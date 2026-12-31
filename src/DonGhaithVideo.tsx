@@ -7,7 +7,6 @@ import {
   useVideoConfig,
 } from "remotion";
 import { Captions } from "./components/Captions";
-import { Timeline } from "./components/Timeline";
 import { KineticTitle } from "./components/KineticTitle";
 import {
   BrandWatermark,
@@ -63,14 +62,6 @@ export const DonGhaithVideo: React.FC<VideoProps> = (props) => {
       <StepBadge scenes={scenes} accent={style.accent} accent2={style.accent2} />
 
       <Captions captions={captions} style={style} />
-
-      {/* Timeline visuelle avec points par scène */}
-      <Timeline
-        scenes={scenes}
-        accent={style.accent}
-        accent2={style.accent2}
-        totalFrames={props.totalFrames}
-      />
 
       {narration ? (
         <Audio

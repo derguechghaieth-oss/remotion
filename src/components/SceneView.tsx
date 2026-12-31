@@ -9,7 +9,6 @@ import {
   useVideoConfig,
 } from "remotion";
 import type { Motion, SceneProps, StyleProps } from "../types";
-import { GlassWidget } from "./GlassWidget";
 import { NewsLowerThird } from "./NewsLowerThird";
 
 type Transform = { scale: number; x: number; y: number };
@@ -860,10 +859,63 @@ export const SceneView: React.FC<{ scene: SceneProps; style: StyleProps }> = ({
                 display: "flex",
                 flexDirection: "column",
                 justifyContent: "center",
-                padding: "4%",
+                padding: "6%",
+                background: "linear-gradient(135deg, #0B0E14 0%, #151A24 100%)",
+                fontFamily: style.sans,
               }}
             >
-              <GlassWidget scene={scene} style={style} />
+              {scene.kicker ? (
+                <div
+                  style={{
+                    alignSelf: "flex-start",
+                    padding: `${Math.round(height * 0.008)}px ${Math.round(width * 0.014)}px`,
+                    background: style.accent,
+                    color: "#0A0A0A",
+                    fontSize: Math.round(width * 0.014),
+                    fontWeight: 800,
+                    letterSpacing: width * 0.0015,
+                    textTransform: "uppercase",
+                    borderRadius: Math.round(width * 0.004),
+                    marginBottom: Math.round(height * 0.016),
+                  }}
+                >
+                  {scene.kicker}
+                </div>
+              ) : null}
+              {scene.title ? (
+                <div
+                  style={{
+                    fontSize: Math.round(width * 0.034),
+                    fontWeight: 900,
+                    color: "#FFFFFF",
+                    lineHeight: 1.12,
+                  }}
+                >
+                  {scene.title}
+                </div>
+              ) : null}
+              <div
+                style={{
+                  marginTop: Math.round(height * 0.014),
+                  height: Math.max(2, Math.round(height * 0.004)),
+                  width: Math.round(width * 0.1),
+                  background: style.accent,
+                  borderRadius: 4,
+                }}
+              />
+              {scene.subtitle ? (
+                <div
+                  style={{
+                    marginTop: Math.round(height * 0.016),
+                    fontSize: Math.round(width * 0.019),
+                    fontWeight: 500,
+                    color: "#C9CED8",
+                    lineHeight: 1.35,
+                  }}
+                >
+                  {scene.subtitle}
+                </div>
+              ) : null}
             </div>
           </div>
         ) : (

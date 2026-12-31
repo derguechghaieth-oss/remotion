@@ -104,7 +104,7 @@ export const Captions: React.FC<{
     return null;
   }
 
-  const fontSize = Math.round(width * 0.088);
+  const fontSize = Math.round(width * 0.055);
   const caption = active[active.length - 1];
   const words = wordsFor(caption, fps);
   if (words.length === 0) {
@@ -131,7 +131,7 @@ export const Captions: React.FC<{
       style={{
         justifyContent: "flex-end",
         alignItems: "center",
-        paddingBottom: height * 0.1,
+        paddingBottom: height * 0.06,
         paddingLeft: width * 0.06,
         paddingRight: width * 0.06,
         pointerEvents: "none",
