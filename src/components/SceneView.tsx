@@ -10,6 +10,7 @@ import {
 } from "remotion";
 import type { Motion, SceneProps, StyleProps } from "../types";
 import { GlassWidget } from "./GlassWidget";
+import { NewsLowerThird } from "./NewsLowerThird";
 
 type Transform = { scale: number; x: number; y: number };
 
@@ -797,9 +798,7 @@ export const SceneView: React.FC<{ scene: SceneProps; style: StyleProps }> = ({
             "linear-gradient(180deg, rgba(0,0,0,0.10) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 70%, rgba(0,0,0,0.18) 100%)",
         }}
       />
-      {scene.effect === "glass" ? (
-        <GlassWidget scene={scene} style={style} />
-      ) : null}
+      <NewsLowerThird scene={scene} style={style} />
     </>
   );
 
