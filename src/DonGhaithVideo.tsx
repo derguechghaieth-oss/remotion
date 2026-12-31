@@ -8,6 +8,7 @@ import {
 } from "remotion";
 import { Captions } from "./components/Captions";
 import { Timeline } from "./components/Timeline";
+import { KineticTitle } from "./components/KineticTitle";
 import {
   BrandWatermark,
   EndFade,
@@ -40,6 +41,9 @@ export const DonGhaithVideo: React.FC<VideoProps> = (props) => {
           premountFor={Math.min(fps * 2, 50)}
         >
           <SceneView scene={scene} style={style} />
+          {scene.kineticTitle && (
+             <KineticTitle text={scene.kineticTitle} color={style.accent} />
+          )}
         </Sequence>
       ))}
 

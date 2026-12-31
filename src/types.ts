@@ -21,6 +21,8 @@
 
 export type Transition = "cut" | "fade" | "slide" | "wipe" | "zoom" | "circle" | "glitch" | "zoom_push" | "flash_cut";
 
+export type Layout = "full" | "split";
+
 export type SceneProps = {
   src: string | null;
   kind: "image" | "video" | "card" | "thumbnail" | "outro";
@@ -29,8 +31,10 @@ export type SceneProps = {
   motion: Motion;
   transition: Transition;
   transitionInFrames: number;
+  layout: Layout; // <-- NOUVEAU
   title?: string;
   subtitle?: string;
+  kineticTitle?: string; // <-- NOUVEAU
   section?: string;
   text?: string;
   fadeIn?: boolean;

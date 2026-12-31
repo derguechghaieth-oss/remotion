@@ -772,6 +772,37 @@ export const SceneView: React.FC<{ scene: SceneProps; style: StyleProps }> = ({
     extrapolateRight: "clamp",
   });
 
+  const isSplit = scene.layout === "split";
+
+  const MainContent = () => (
+    <>
+      <Media scene={scene} />
+      {/* Flash de couleur d'accent au début de chaque scène */}
+      <AbsoluteFill
+        style={{
+          top: 0,
+          left: 0,
+          right: 0,
+          bottom: 0,
+          backgroundColor: style.accent,
+          opacity: sceneFlash * 0.18,
+          mixBlendMode: "screen",
+          pointerEvents: "none",
+          zIndex: 55,
+        }}
+      />
+      <AbsoluteFill
+        style={{
+          background:
+            "linear-gradient(180deg, rgba(0,0,0,0.10) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 70%, rgba(0,0,0,0.18) 100%)",
+        }}
+      />
+      {scene.effect === "glass" ? (
+        <GlassWidget scene={scene} style={style} />
+      ) : null}
+    </>
+  );
+
   return (
     <AbsoluteFill style={{ ...wrapper, transform: `scale(${hookMotion}) translateX(${hookPan}px)` }}>
       {isFirstScene ? <HookPunch scene={scene} style={style} /> : null}
@@ -804,33 +835,40 @@ export const SceneView: React.FC<{ scene: SceneProps; style: StyleProps }> = ({
             <Media scene={scene} />
             <ThumbnailContent scene={scene} style={style} />
           </>
-        ) : (
-          <>
-            <Media scene={scene} />
-            {/* Flash de couleur d'accent au début de chaque scène */}
-            <AbsoluteFill
+        ) : isSplit ? (
+          <div
+            style={{
+              display: "flex",
+              width: "100%",
+              height: "100%",
+              backgroundColor: style.bg,
+            }}
+          >
+            <div
               style={{
-                top: 0,
-                left: 0,
-                right: 0,
-                bottom: 0,
-                backgroundColor: style.accent,
-                opacity: sceneFlash * 0.18,
-                mixBlendMode: "screen",
-                pointerEvents: "none",
-                zIndex: 55,
+                flex: 1,
+                position: "relative",
+                overflow: "hidden",
+                borderRight: `2px solid ${style.accent}44`,
               }}
-            />
-            <AbsoluteFill
+            >
+              <Media scene={scene} />
+            </div>
+            <div
               style={{
-                background:
-                  "linear-gradient(180deg, rgba(0,0,0,0.10) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 70%, rgba(0,0,0,0.18) 100%)",
+                flex: 1,
+                position: "relative",
+                display: "flex",
+                flexDirection: "column",
+                justifyContent: "center",
+                padding: "4%",
               }}
-            />
-            {scene.effect === "glass" ? (
+            >
               <GlassWidget scene={scene} style={style} />
-            ) : null}
-          </>
+            </div>
+          </div>
+        ) : (
+          <MainContent />
         )}
       </AbsoluteFill>
       {hookGlow > 0.001 ? (
