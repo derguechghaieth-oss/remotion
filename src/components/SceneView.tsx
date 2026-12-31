@@ -107,6 +107,9 @@ const Media: React.FC<{ scene: SceneProps }> = ({ scene }) => {
     transform,
     transformStyle: "preserve-3d",
     willChange: "transform",
+    // Filtre d'amélioration d'image : contraste, saturation et légère luminosité
+    // pour un rendu plus net et cinématographique (color grading léger).
+    filter: "contrast(1.06) saturate(1.12) brightness(1.03)",
   };
 
   if (scene.kind === "video") {
