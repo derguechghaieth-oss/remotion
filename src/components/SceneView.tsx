@@ -689,7 +689,7 @@ export const SceneView: React.FC<{ scene: SceneProps; style: StyleProps }> = ({
   style,
 }) => {
   const frame = useCurrentFrame();
-  const { fps, width } = useVideoConfig();
+  const { fps, width, height } = useVideoConfig();
   const inFrames = Math.max(0, scene.transitionInFrames);
   const p =
     inFrames > 0

@@ -31,7 +31,7 @@ export type SceneProps = {
   motion: Motion;
   transition: Transition;
   transitionInFrames: number;
-  layout: Layout; // <-- NOUVEAU
+  layout?: Layout; // <-- NOUVEAU
   title?: string;
   subtitle?: string;
   kineticTitle?: string; // <-- NOUVEAU
