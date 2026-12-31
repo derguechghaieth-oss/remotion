@@ -103,7 +103,7 @@ const Media: React.FC<{ scene: SceneProps }> = ({ scene }) => {
   const shared: React.CSSProperties = {
     width: "100%",
     height: "100%",
-    objectFit: "contain",
+    objectFit: "cover",
     transform,
     transformStyle: "preserve-3d",
     willChange: "transform",

@@ -61,6 +61,22 @@ export const DonGhaithVideo: React.FC<VideoProps> = (props) => {
       />
       <StepBadge scenes={scenes} accent={style.accent} accent2={style.accent2} />
 
+      {/* Bande de sous-titres : masque le carton incrusté dans la source. */}
+      <div
+        style={{
+          position: "absolute",
+          left: 0,
+          right: 0,
+          bottom: 0,
+          height: "9.5%",
+          background:
+            "linear-gradient(180deg, rgba(5,7,13,0.96) 0%, rgba(5,7,13,0.98) 30%, #05070D 100%)",
+          boxShadow: "0 -10px 24px rgba(0,0,0,0.5)",
+          pointerEvents: "none",
+          zIndex: 70,
+        }}
+      />
+
       <Captions captions={captions} style={style} />
 
       {narration ? (
