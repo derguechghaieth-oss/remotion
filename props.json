@@ -55,9 +55,185 @@
       "still": false
     }
   ],
-  "captions": [],
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "48 heures après les frappes à Cuba"
+    },
+    {
+      "start": 4.0,
+      "end": 8.0,
+      "text": "notre équipe est sur place"
+    },
+    {
+      "start": 8.0,
+      "end": 12.0,
+      "text": "nous vous rapportons les faits"
+    },
+    {
+      "start": 12.0,
+      "end": 16.0,
+      "text": "la situation reste tendue"
+    },
+    {
+      "start": 16.0,
+      "end": 20.0,
+      "text": "les infrastructures sont touchées"
+    },
+    {
+      "start": 20.0,
+      "end": 24.0,
+      "text": "les secours sont mobilisés"
+    },
+    {
+      "start": 24.0,
+      "end": 28.0,
+      "text": "la population reste mobilisée"
+    },
+    {
+      "start": 28.0,
+      "end": 32.0,
+      "text": "les autorités n ont pas encore réagi"
+    },
+    {
+      "start": 32.0,
+      "end": 36.0,
+      "text": "les images sont exclusives"
+    },
+    {
+      "start": 36.0,
+      "end": 40.0,
+      "text": "voici ce qui s est passé"
+    },
+    {
+      "start": 40.0,
+      "end": 44.0,
+      "text": "les frappes ont ciblé"
+    },
+    {
+      "start": 44.0,
+      "end": 48.0,
+      "text": "des zones stratégiques"
+    },
+    {
+      "start": 48.0,
+      "end": 52.0,
+      "text": "les dégâts sont considérables"
+    },
+    {
+      "start": 52.0,
+      "end": 56.0,
+      "text": "plusieurs bâtiments sont détruits"
+    },
+    {
+      "start": 56.0,
+      "end": 60.0,
+      "text": "les routes sont bloquées"
+    },
+    {
+      "start": 60.0,
+      "end": 64.0,
+      "text": "l électricité est coupée"
+    },
+    {
+      "start": 64.0,
+      "end": 68.0,
+      "text": "les communications sont interrompues"
+    },
+    {
+      "start": 68.0,
+      "end": 72.0,
+      "text": "les habitants s organisent"
+    },
+    {
+      "start": 72.0,
+      "end": 76.0,
+      "text": "la solidarité s installe"
+    },
+    {
+      "start": 76.0,
+      "end": 80.0,
+      "text": "les premiers secours arrivent"
+    },
+    {
+      "start": 80.0,
+      "end": 84.0,
+      "text": "les hôpitaux sont saturés"
+    },
+    {
+      "start": 84.0,
+      "end": 88.0,
+      "text": "les médecins travaillent sans relâche"
+    },
+    {
+      "start": 88.0,
+      "end": 92.0,
+      "text": "les besoins sont urgents"
+    },
+    {
+      "start": 92.0,
+      "end": 96.0,
+      "text": "eau, nourriture, médicaments"
+    },
+    {
+      "start": 96.0,
+      "end": 100.0,
+      "text": "la communauté internationale observe"
+    },
+    {
+      "start": 100.0,
+      "end": 104.0,
+      "text": "les réactions se multiplient"
+    },
+    {
+      "start": 104.0,
+      "end": 108.0,
+      "text": "l ONU appelle au calme"
+    },
+    {
+      "start": 108.0,
+      "end": 112.0,
+      "text": "les pays voisins s inquiètent"
+    },
+    {
+      "start": 112.0,
+      "end": 116.0,
+      "text": "la situation évolue rapidement"
+    },
+    {
+      "start": 116.0,
+      "end": 120.0,
+      "text": "nous restons sur place"
+    },
+    {
+      "start": 120.0,
+      "end": 124.0,
+      "text": "pour vous tenir informés"
+    },
+    {
+      "start": 124.0,
+      "end": 128.0,
+      "text": "suivez notre couverture"
+    },
+    {
+      "start": 128.0,
+      "end": 132.0,
+      "text": "en direct de Cuba"
+    },
+    {
+      "start": 132.0,
+      "end": 136.0,
+      "text": "merci de votre attention"
+    },
+    {
+      "start": 136.0,
+      "end": 140.0,
+      "text": "DON GHAITH CUT"
+    }
+  ],
   "narration": null,
-  "music": null,
+  "music": "audio/March to Ruin [7PvZQigR470].mp3",
   "musicVolume": 0.18,
   "narrationVolume": 1.0,
   "style": {
