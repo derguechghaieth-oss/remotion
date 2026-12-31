@@ -110,7 +110,7 @@ const Media: React.FC<{ scene: SceneProps }> = ({ scene }) => {
   };
 
   if (scene.kind === "video") {
-    return <OffthreadVideo src={staticFile(scene.src)} muted style={shared} />;
+    return <OffthreadVideo src={staticFile(scene.src)} style={shared} />;
   }
 
   return <Img src={staticFile(scene.src)} style={shared} />;
