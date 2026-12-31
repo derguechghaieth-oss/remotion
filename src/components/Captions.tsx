@@ -135,6 +135,7 @@ export const Captions: React.FC<{
         paddingLeft: width * 0.06,
         paddingRight: width * 0.06,
         pointerEvents: "none",
+        zIndex: 80,
       }}
     >
       <div
