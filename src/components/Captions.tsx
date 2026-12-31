@@ -62,9 +62,9 @@ const WordView: React.FC<{
   const opacity = local < 0 ? 0 : interpolate(appear, [0, 1], [0, 1]);
   // Effet 3D : rotation sur l'axe X + scale progressif
   const rotation = interpolate(appear, [0, 1], [-40, 0]);
-  // Scale : 0.82 → 1.0 (inactif) / 1.18 (actif, mot prononcé)
-  const baseScale = interpolate(appear, [0, 1], [0.82, 1]);
-  const scale = active ? baseScale * 1.18 : baseScale;
+  // Scale : 0.86 → 1.0, léger coup de pouce (1.06) sur le mot prononcé.
+  const baseScale = interpolate(appear, [0, 1], [0.86, 1]);
+  const scale = active ? baseScale * 1.06 : baseScale;
   const isNumber = /\d/.test(word.text);
 
   return (
@@ -73,13 +73,11 @@ const WordView: React.FC<{
         display: "inline-block",
         opacity,
         transform: `perspective(500px) rotateX(${rotation}deg) scale(${scale})`,
-        color: active ? "#05070D" : isNumber ? HIGHLIGHT : "#FFFFFF",
-        background: active ? HIGHLIGHT : "transparent",
-        padding: active ? "2px 10px" : "0",
-        borderRadius: active ? 8 : 0,
-        boxShadow: active
-          ? "0 0 18px rgba(255, 212, 0, 0.55), 0 4px 12px rgba(0, 0, 0, 0.45)"
-          : "none",
+        color: active || isNumber ? HIGHLIGHT : "#FFFFFF",
+        background: "transparent",
+        padding: "0 2px",
+        borderRadius: 0,
+        boxShadow: "none",
         transformOrigin: "center bottom",
         whiteSpace: "pre-wrap",
       }}
