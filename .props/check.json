@@ -1,0 +1,48 @@
+{
+ "fps": 25,
+ "width": 1080,
+ "height": 1920,
+ "totalFrames": 137,
+ "scenes": [
+  {
+   "src": "media/gassware-test-glass-3d/scene-01-wikimedia-commons-fromag.jpg",
+   "kind": "image",
+   "fromFrame": 0,
+   "durationInFrames": 137,
+   "motion": "pan_left",
+   "transition": "cut",
+   "transitionInFrames": 0,
+   "title": "Avant d'arriver sur la table, le fromage français",
+   "subtitle": "",
+   "section": "intro",
+   "fadeIn": false,
+   "fadeOut": false,
+   "badge": "DON GHAITH CUT",
+   "effect": "glass",
+   "kicker": "",
+   "body": "Comté passe par des mains, des caves et des heures d'attente. Ce trajet décide de presque tout",
+   "bullets": [],
+   "number": "",
+   "numberLabel": "",
+   "series": [],
+   "seriesLabels": []
+  }
+ ],
+ "captions": [],
+ "narration": null,
+ "music": null,
+ "musicVolume": 1.0,
+ "narrationVolume": 1.0,
+ "style": {
+  "accent": "#38BDF7",
+  "accent2": "#60A5FA",
+  "bg": "#0F172A",
+  "text": "#F4F7FF",
+  "serif": "DGC Serif",
+  "sans": "DGC Sans"
+ },
+ "topic": "Test glass 3D",
+ "title": "Test glass 3D",
+ "brand": "DON GHAITH CUT",
+ "effects": "lite"
+}

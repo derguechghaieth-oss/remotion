@@ -1,0 +1,506 @@
+{
+ "fps": 25,
+ "width": 1920,
+ "height": 1080,
+ "totalFrames": 3278,
+ "scenes": [
+  {
+   "src": null,
+   "kind": "card",
+   "still": false,
+   "fromFrame": 0,
+   "durationInFrames": 50,
+   "motion": "zoom_in_slow",
+   "transition": "cut",
+   "transitionInFrames": 0,
+   "title": "",
+   "subtitle": "",
+   "body": "",
+   "section": "",
+   "fadeIn": false,
+   "fadeOut": false,
+   "badge": "DON GHAITH CUT",
+   "effect": "",
+   "kicker": "",
+   "bullets": [],
+   "number": "",
+   "numberLabel": "",
+   "series": [],
+   "seriesLabels": [],
+   "reaction": ""
+  },
+  {
+   "src": null,
+   "kind": "card",
+   "still": false,
+   "fromFrame": 0,
+   "durationInFrames": 3187,
+   "motion": "zoom_in_slow",
+   "transition": "cut",
+   "transitionInFrames": 0,
+   "title": "",
+   "subtitle": "",
+   "body": "",
+   "section": "",
+   "fadeIn": false,
+   "fadeOut": false,
+   "badge": "DON GHAITH CUT",
+   "effect": "",
+   "kicker": "",
+   "bullets": [],
+   "number": "",
+   "numberLabel": "",
+   "series": [],
+   "seriesLabels": [],
+   "reaction": ""
+  },
+  {
+   "src": null,
+   "kind": "card",
+   "still": false,
+   "fromFrame": 0,
+   "durationInFrames": 41,
+   "motion": "zoom_in_slow",
+   "transition": "cut",
+   "transitionInFrames": 0,
+   "title": "",
+   "subtitle": "",
+   "body": "",
+   "section": "",
+   "fadeIn": false,
+   "fadeOut": false,
+   "badge": "DON GHAITH CUT",
+   "effect": "",
+   "kicker": "",
+   "bullets": [],
+   "number": "",
+   "numberLabel": "",
+   "series": [],
+   "seriesLabels": [],
+   "reaction": ""
+  }
+ ],
+ "captions": [
+  {
+   "start": 2.055,
+   "end": 3.381,
+   "text": "Débutons avec ces images"
+  },
+  {
+   "start": 3.391,
+   "end": 4.808,
+   "text": "De Cuba, notre équipe a pu se"
+  },
+  {
+   "start": 4.818,
+   "end": 5.808,
+   "text": "Rendre sur place."
+  },
+  {
+   "start": 5.818,
+   "end": 7.445,
+   "text": "À quoi ressemble la Havane"
+  },
+  {
+   "start": 7.455,
+   "end": 8.535,
+   "text": "Un peu plus de deux jours après"
+  },
+  {
+   "start": 8.545,
+   "end": 9.59,
+   "text": "L'attaque des États-Unis?"
+  },
+  {
+   "start": 9.6,
+   "end": 11.19,
+   "text": "Michel Scott, Fabrice Hamzell"
+  },
+  {
+   "start": 11.2,
+   "end": 12.182,
+   "text": "Et Dianna Valderama."
+  },
+  {
+   "start": 13.273,
+   "end": 14.654,
+   "text": "Premiers vols, après deux"
+  },
+  {
+   "start": 14.664,
+   "end": 15.626,
+   "text": "Jours de suspension"
+  },
+  {
+   "start": 15.636,
+   "end": 17.59,
+   "text": "Des liaisons aériennes vers Cuba."
+  },
+  {
+   "start": 17.6,
+   "end": 19.445,
+   "text": "À notre arrivée à la Havane,"
+  },
+  {
+   "start": 19.455,
+   "end": 20.781,
+   "text": "L'aéroport recommence tout"
+  },
+  {
+   "start": 20.791,
+   "end": 22.426,
+   "text": "Juste à fonctionner, mais rien"
+  },
+  {
+   "start": 22.436,
+   "end": 23.917,
+   "text": "Ne trahit l'état de tension"
+  },
+  {
+   "start": 23.927,
+   "end": 25.935,
+   "text": "Dans lequel le pays vit depuis"
+  },
+  {
+   "start": 25.945,
+   "end": 27.245,
+   "text": "Lundi, depuis cette nuit"
+  },
+  {
+   "start": 27.255,
+   "end": 28.545,
+   "text": "De frappes américaines."
+  },
+  {
+   "start": 28.6,
+   "end": 29.508,
+   "text": "C'est une guerre"
+  },
+  {
+   "start": 29.518,
+   "end": 31.299,
+   "text": "Qui a commencé, mais après tout,"
+  },
+  {
+   "start": 31.309,
+   "end": 32.826,
+   "text": "Nous sommes en guerre depuis 60 ans."
+  },
+  {
+   "start": 32.836,
+   "end": 34.135,
+   "text": "Moi, je pense qu'ils vont nous"
+  },
+  {
+   "start": 34.145,
+   "end": 35.154,
+   "text": "Attaquer à nouveau."
+  },
+  {
+   "start": 35.164,
+   "end": 36.354,
+   "text": "Mais tout le monde est prêt"
+  },
+  {
+   "start": 36.364,
+   "end": 37.517,
+   "text": "Ici pour y faire face."
+  },
+  {
+   "start": 37.527,
+   "end": 40.354,
+   "text": "Ça a été une surprise, c'est Vrai."
+  },
+  {
+   "start": 40.364,
+   "end": 41.226,
+   "text": "Mais en même temps, tout"
+  },
+  {
+   "start": 41.236,
+   "end": 42.263,
+   "text": "Le monde s'attendait à ce que ça"
+  },
+  {
+   "start": 42.273,
+   "end": 42.717,
+   "text": "Arrive."
+  },
+  {
+   "start": 42.727,
+   "end": 46.435,
+   "text": "Nous arrivons dans le quartier"
+  },
+  {
+   "start": 46.445,
+   "end": 48.508,
+   "text": "De Casablanca, près"
+  },
+  {
+   "start": 48.518,
+   "end": 49.826,
+   "text": "Des chantiers navals, le site"
+  },
+  {
+   "start": 49.836,
+   "end": 51.663,
+   "text": "Qui a été visé Par le bombardement."
+  },
+  {
+   "start": 51.673,
+   "end": 53.554,
+   "text": "Et surprise, ils sont nombreux"
+  },
+  {
+   "start": 53.564,
+   "end": 54.218,
+   "text": "Dehors."
+  },
+  {
+   "start": 54.273,
+   "end": 55.508,
+   "text": "Il y a beaucoup de gens"
+  },
+  {
+   "start": 55.518,
+   "end": 57.154,
+   "text": "Sortant dans les rues comme"
+  },
+  {
+   "start": 57.164,
+   "end": 58.717,
+   "text": "Pour défier le danger."
+  },
+  {
+   "start": 58.727,
+   "end": 59.763,
+   "text": "Il y a beaucoup de monde là"
+  },
+  {
+   "start": 59.773,
+   "end": 61.117,
+   "text": "Et pourtant on est tout prêt."
+  },
+  {
+   "start": 61.127,
+   "end": 62.717,
+   "text": "Vraiment, les frappes ont eu"
+  },
+  {
+   "start": 62.727,
+   "end": 64.764,
+   "text": "Lieu juste au bout De cette rue là."
+  },
+  {
+   "start": 65.673,
+   "end": 67.126,
+   "text": "Les impacts ont eu lieu à 100"
+  },
+  {
+   "start": 67.136,
+   "end": 69.517,
+   "text": "Mètres à peine de chez Maria Teresa."
+  },
+  {
+   "start": 69.527,
+   "end": 70.826,
+   "text": "Elle n'a jamais pensé"
+  },
+  {
+   "start": 70.836,
+   "end": 72.226,
+   "text": "Que dans les entrepôts qui ont été"
+  },
+  {
+   "start": 72.236,
+   "end": 73.199,
+   "text": "Touchés se cacher"
+  },
+  {
+   "start": 73.209,
+   "end": 74.972,
+   "text": "De l'armement stratégique."
+  },
+  {
+   "start": 74.982,
+   "end": 76.608,
+   "text": "Et pourtant, les impacts"
+  },
+  {
+   "start": 76.618,
+   "end": 77.617,
+   "text": "Déclat de missiles"
+  },
+  {
+   "start": 77.627,
+   "end": 79.754,
+   "text": "Sur ces murs témoignent de la violence"
+  },
+  {
+   "start": 79.764,
+   "end": 80.655,
+   "text": "Des frappes."
+  },
+  {
+   "start": 80.709,
+   "end": 82.145,
+   "text": "C'était horrible à trois"
+  },
+  {
+   "start": 82.155,
+   "end": 83.335,
+   "text": "Heures du matin."
+  },
+  {
+   "start": 83.345,
+   "end": 84.49,
+   "text": "On a entendu les bruits"
+  },
+  {
+   "start": 84.5,
+   "end": 86.099,
+   "text": "De missiles et ça a explosé."
+  },
+  {
+   "start": 86.109,
+   "end": 88.135,
+   "text": "Mafia criait, on va tous nous"
+  },
+  {
+   "start": 88.145,
+   "end": 89.745,
+   "text": "Tuer, on va tous nous tuer."
+  },
+  {
+   "start": 92.473,
+   "end": 92.628,
+   "text": "La question qui tarot"
+  },
+  {
+   "start": 92.638,
+   "end": 95.5,
+   "text": "De les Cubains que nous croisons,"
+  },
+  {
+   "start": 95.51,
+   "end": 96.5,
+   "text": "Quand donc aura lieu"
+  },
+  {
+   "start": 96.51,
+   "end": 98.173,
+   "text": "La prochaine offensive de Donald"
+  },
+  {
+   "start": 98.183,
+   "end": 99.282,
+   "text": "Trump? Personne ne s'aventure"
+  },
+  {
+   "start": 99.292,
+   "end": 100.519,
+   "text": "À souhaiter ouvertement bien sûr"
+  },
+  {
+   "start": 100.529,
+   "end": 101.973,
+   "text": "La chute du régime castrice"
+  },
+  {
+   "start": 101.983,
+   "end": 103.491,
+   "text": "Qui bénéficie pour le moment"
+  },
+  {
+   "start": 103.501,
+   "end": 104.9,
+   "text": "D'un réflexe patriotique"
+  },
+  {
+   "start": 104.91,
+   "end": 106.233,
+   "text": "Clairement exprimé."
+  },
+  {
+   "start": 106.243,
+   "end": 108.697,
+   "text": "Le gouvernement américain"
+  },
+  {
+   "start": 108.707,
+   "end": 111.488,
+   "text": "Est épouvantable."
+  },
+  {
+   "start": 111.498,
+   "end": 113.088,
+   "text": "Il n'en a rien à faire"
+  },
+  {
+   "start": 113.098,
+   "end": 115.571,
+   "text": "Du peuple cuban."
+  },
+  {
+   "start": 117.273,
+   "end": 117.708,
+   "text": "Passer la stupeur, l'attaque"
+  },
+  {
+   "start": 117.718,
+   "end": 119.935,
+   "text": "Américaine a provoqué colère"
+  },
+  {
+   "start": 119.945,
+   "end": 121.208,
+   "text": "Et incompréhension parmi"
+  },
+  {
+   "start": 121.218,
+   "end": 122.908,
+   "text": "La population cubaine et semble"
+  },
+  {
+   "start": 122.918,
+   "end": 124.235,
+   "text": "Avoir re-soudé les soutiens"
+  },
+  {
+   "start": 124.245,
+   "end": 125.481,
+   "text": "Du régime de la Havane"
+  },
+  {
+   "start": 125.491,
+   "end": 126.981,
+   "text": "Qui promettent une résistance"
+  },
+  {
+   "start": 126.991,
+   "end": 128.217,
+   "text": "Acharnée en cas de nouvelles"
+  },
+  {
+   "start": 128.227,
+   "end": 129.455,
+   "text": "Interventions militaires."
+  }
+ ],
+ "narration": null,
+ "music": null,
+ "musicVolume": 1.0,
+ "narrationVolume": 1.0,
+ "style": {
+  "accent": "#C9A227",
+  "accent2": "#8A6F2A",
+  "bg": "#050505",
+  "text": "#F5F1E6",
+  "serif": "DGC Serif",
+  "sans": "DGC Sans"
+ },
+ "topic": "48 heures après les frappes à Cuba",
+ "title": "48 heures après les frappes à Cuba",
+ "brand": "DON GHAITH CUT",
+ "effects": "lite"
+}

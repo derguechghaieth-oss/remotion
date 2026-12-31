@@ -1,0 +1,98 @@
+import { Audio } from "@remotion/media";
+import {
+  AbsoluteFill,
+  Sequence,
+  interpolate,
+  staticFile,
+  useVideoConfig,
+} from "remotion";
+import { Captions } from "./components/Captions";
+import {
+  BrandWatermark,
+  EndFade,
+  GlobalProgress,
+  Overlays,
+  StepBadge,
+} from "./components/Overlays";
+import { SceneView } from "./components/SceneView";
+import { ensureStudioFonts } from "./fonts";
+import type { VideoProps } from "./types";
+
+/**
+ * Composition unique du studio : le pont Python lui transmet un plan de
+ * montage complet (scènes, mouvements, transitions, sous-titres, sons) et
+ * Remotion n'a plus qu'à animer. Aucun contenu n'est codé en dur ici.
+ */
+export const DonGhaithVideo: React.FC<VideoProps> = (props) => {
+  ensureStudioFonts();
+  const { fps } = useVideoConfig();
+  const { scenes, style, captions, narration, music } = props;
+  const outroScene = scenes.find((scene) => scene.kind === "outro");
+
+  return (
+    <AbsoluteFill style={{ backgroundColor: style.bg }}>
+      {scenes.map((scene, index) => (
+        <Sequence
+          key={`scene-${index}-${scene.fromFrame}`}
+          from={Math.max(0, Math.round(scene.fromFrame))}
+          durationInFrames={Math.max(1, Math.round(scene.durationInFrames))}
+          premountFor={Math.min(fps * 2, 50)}
+        >
+          <SceneView scene={scene} style={style} />
+        </Sequence>
+      ))}
+
+      <Overlays accent={style.accent} level={props.effects} />
+
+      {/* Repères créateurs persistants : progression, marque, étape. */}
+      <GlobalProgress
+        accent={style.accent}
+        accent2={style.accent2}
+        totalFrames={props.totalFrames}
+      />
+      <BrandWatermark
+        brand={props.brand || "DON GHAITH CUT"}
+        accent={style.accent}
+        hideAtFrame={outroScene ? Math.round(outroScene.fromFrame) : undefined}
+      />
+      <StepBadge scenes={scenes} accent={style.accent} accent2={style.accent2} />
+
+      <Captions captions={captions} style={style} />
+
+      {narration ? (
+        <Audio
+          src={staticFile(narration)}
+          volume={(frame) =>
+            interpolate(
+              frame,
+              [0, Math.max(1, fps * 0.05), Math.max(fps * 0.1, props.totalFrames - fps * 0.3), props.totalFrames],
+              [0, props.narrationVolume, props.narrationVolume, 0],
+              { extrapolateLeft: "clamp", extrapolateRight: "clamp" },
+            )
+          }
+        />
+      ) : null}
+
+      {music ? (
+        <Audio
+          src={staticFile(music)}
+          volume={(frame) =>
+            interpolate(
+              frame,
+              [
+                0,
+                Math.max(1, fps * 0.05),
+                Math.max(fps * 0.1, props.totalFrames - fps * 0.25),
+                props.totalFrames,
+              ],
+              [0, props.musicVolume, props.musicVolume, 0],
+              { extrapolateLeft: "clamp", extrapolateRight: "clamp" },
+            )
+          }
+        />
+      ) : null}
+
+      <EndFade frames={0.6} />
+    </AbsoluteFill>
+  );
+};

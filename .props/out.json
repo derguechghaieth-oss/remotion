@@ -1,0 +1,48 @@
+{
+ "fps": 25,
+ "width": 720,
+ "height": 1280,
+ "totalFrames": 125,
+ "scenes": [
+  {
+   "src": "media/gassware-test-glass/scene-01-wikimedia-commons-bos-na.jpg",
+   "kind": "image",
+   "fromFrame": 0,
+   "durationInFrames": 125,
+   "motion": "zoom_in",
+   "transition": "cut",
+   "transitionInFrames": 0,
+   "title": "Test",
+   "subtitle": "",
+   "section": "",
+   "fadeIn": false,
+   "fadeOut": false,
+   "badge": "DON GHAITH CUT",
+   "effect": "glass",
+   "kicker": "",
+   "body": "",
+   "bullets": [],
+   "number": "",
+   "numberLabel": "",
+   "series": [],
+   "seriesLabels": []
+  }
+ ],
+ "captions": [],
+ "narration": null,
+ "music": null,
+ "musicVolume": 1.0,
+ "narrationVolume": 1.0,
+ "style": {
+  "accent": "#38BDF7",
+  "accent2": "#60A5FA",
+  "bg": "#0F172A",
+  "text": "#F4F7FF",
+  "serif": "DGC Serif",
+  "sans": "DGC Sans"
+ },
+ "topic": "Test glass",
+ "title": "Test glass",
+ "brand": "DON GHAITH CUT",
+ "effects": "full"
+}
