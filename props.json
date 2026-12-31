@@ -247,5 +247,182 @@
   "topic": "48 heures après les frappes à Cuba",
   "title": "48 heures après les frappes à Cuba",
   "brand": "DON GHAITH CUT",
-  "effects": "lite"
+  "effects": "lite",
+  "sfx": [
+    {
+      "start": 0.0,
+      "src": "sfx/whoosh-1.wav",
+      "volume": 0.6
+    },
+    {
+      "start": 4.0,
+      "src": "sfx/pop-1.wav",
+      "volume": 0.5
+    },
+    {
+      "start": 8.0,
+      "src": "sfx/impact-1.wav",
+      "volume": 0.5
+    },
+    {
+      "start": 12.0,
+      "src": "sfx/click-soft-1.wav",
+      "volume": 0.4
+    },
+    {
+      "start": 16.0,
+      "src": "sfx/whoosh-2.wav",
+      "volume": 0.5
+    },
+    {
+      "start": 20.0,
+      "src": "sfx/impact-2.wav",
+      "volume": 0.5
+    },
+    {
+      "start": 24.0,
+      "src": "sfx/pop-2.wav",
+      "volume": 0.4
+    },
+    {
+      "start": 28.0,
+      "src": "sfx/click-firm-1.wav",
+      "volume": 0.4
+    },
+    {
+      "start": 32.0,
+      "src": "sfx/whoosh-1.wav",
+      "volume": 0.5
+    },
+    {
+      "start": 36.0,
+      "src": "sfx/impact-3.wav",
+      "volume": 0.5
+    },
+    {
+      "start": 40.0,
+      "src": "sfx/pop-1.wav",
+      "volume": 0.4
+    },
+    {
+      "start": 44.0,
+      "src": "sfx/click-soft-2.wav",
+      "volume": 0.4
+    },
+    {
+      "start": 48.0,
+      "src": "sfx/whoosh-2.wav",
+      "volume": 0.5
+    },
+    {
+      "start": 52.0,
+      "src": "sfx/impact-1.wav",
+      "volume": 0.5
+    },
+    {
+      "start": 56.0,
+      "src": "sfx/pop-2.wav",
+      "volume": 0.4
+    },
+    {
+      "start": 60.0,
+      "src": "sfx/click-firm-2.wav",
+      "volume": 0.4
+    },
+    {
+      "start": 64.0,
+      "src": "sfx/whoosh-1.wav",
+      "volume": 0.5
+    },
+    {
+      "start": 68.0,
+      "src": "sfx/impact-2.wav",
+      "volume": 0.5
+    },
+    {
+      "start": 72.0,
+      "src": "sfx/pop-1.wav",
+      "volume": 0.4
+    },
+    {
+      "start": 76.0,
+      "src": "sfx/click-soft-3.wav",
+      "volume": 0.4
+    },
+    {
+      "start": 80.0,
+      "src": "sfx/whoosh-2.wav",
+      "volume": 0.5
+    },
+    {
+      "start": 84.0,
+      "src": "sfx/impact-3.wav",
+      "volume": 0.5
+    },
+    {
+      "start": 88.0,
+      "src": "sfx/pop-2.wav",
+      "volume": 0.4
+    },
+    {
+      "start": 92.0,
+      "src": "sfx/click-firm-3.wav",
+      "volume": 0.4
+    },
+    {
+      "start": 96.0,
+      "src": "sfx/whoosh-1.wav",
+      "volume": 0.5
+    },
+    {
+      "start": 100.0,
+      "src": "sfx/impact-1.wav",
+      "volume": 0.5
+    },
+    {
+      "start": 104.0,
+      "src": "sfx/pop-1.wav",
+      "volume": 0.4
+    },
+    {
+      "start": 108.0,
+      "src": "sfx/click-soft-1.wav",
+      "volume": 0.4
+    },
+    {
+      "start": 112.0,
+      "src": "sfx/whoosh-2.wav",
+      "volume": 0.5
+    },
+    {
+      "start": 116.0,
+      "src": "sfx/impact-2.wav",
+      "volume": 0.5
+    },
+    {
+      "start": 120.0,
+      "src": "sfx/pop-2.wav",
+      "volume": 0.4
+    },
+    {
+      "start": 124.0,
+      "src": "sfx/click-firm-1.wav",
+      "volume": 0.4
+    },
+    {
+      "start": 128.0,
+      "src": "sfx/whoosh-1.wav",
+      "volume": 0.5
+    },
+    {
+      "start": 132.0,
+      "src": "sfx/impact-3.wav",
+      "volume": 0.5
+    },
+    {
+      "start": 136.0,
+      "src": "sfx/confirm-1.wav",
+      "volume": 0.5
+    }
+  ]
 }

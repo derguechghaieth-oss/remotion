@@ -64,6 +64,12 @@ export type StyleProps = {
   sans: string;
 };
 
+export type SFX = {
+  start: number;
+  src: string;
+  volume?: number;
+};
+
 export type VideoProps = {
   fps: number;
   width: number;
@@ -73,6 +79,7 @@ export type VideoProps = {
   captions: Caption[];
   narration: string | null;
   music: string | null;
+  sfx: SFX[];
   musicVolume: number;
   narrationVolume: number;
   style: StyleProps;

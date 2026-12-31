@@ -28,6 +28,7 @@ const FALLBACK: VideoProps = {
   captions: [],
   narration: null,
   music: null,
+  sfx: [],
   musicVolume: 0.18,
   narrationVolume: 1,
   style: {

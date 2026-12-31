@@ -26,7 +26,7 @@ import type { VideoProps } from "./types";
 export const DonGhaithVideo: React.FC<VideoProps> = (props) => {
   ensureStudioFonts();
   const { fps } = useVideoConfig();
-  const { scenes, style, captions, narration, music } = props;
+  const { scenes, style, captions, narration, music, sfx } = props;
   const outroScene = scenes.find((scene) => scene.kind === "outro");
 
   return (
@@ -91,6 +91,25 @@ export const DonGhaithVideo: React.FC<VideoProps> = (props) => {
           }
         />
       ) : null}
+
+      {/* Effets sonores ponctuels (bruitages) */}
+      {sfx.map((s, i) => (
+        <Audio
+          key={`sfx-${i}`}
+          src={staticFile(s.src)}
+          volume={(frame) => {
+            const startFrame = s.start * fps;
+            const endFrame = startFrame + fps * 2;
+            if (frame < startFrame || frame > endFrame) return 0;
+            return interpolate(
+              frame,
+              [startFrame, startFrame + fps * 0.5, endFrame],
+              [0, s.volume ?? 1, 0],
+              { extrapolateLeft: "clamp", extrapolateRight: "clamp" },
+            );
+          }}
+        />
+      ))}
 
       <EndFade frames={0.6} />
     </AbsoluteFill>
