@@ -68,7 +68,7 @@ export const DonGhaithVideo: React.FC<VideoProps> = (props) => {
           left: 0,
           right: 0,
           bottom: 0,
-          height: "9.5%",
+          height: "12%",
           background:
             "linear-gradient(180deg, rgba(5,7,13,0.96) 0%, rgba(5,7,13,0.98) 30%, #05070D 100%)",
           boxShadow: "0 -10px 24px rgba(0,0,0,0.5)",

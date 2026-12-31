@@ -131,7 +131,7 @@ export const Captions: React.FC<{
       style={{
         justifyContent: "flex-end",
         alignItems: "center",
-        paddingBottom: height * 0.02,
+        paddingBottom: height * 0.045,
         paddingLeft: width * 0.06,
         paddingRight: width * 0.06,
         pointerEvents: "none",
