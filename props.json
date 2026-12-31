@@ -29,7 +29,7 @@
       "reaction": "",
       "still": false,
       "layout": "full",
-      "kineticTitle": "RAPPORT SPÉCIAL"
+      "kineticTitle": ""
     },
     {
       "src": "media/scene_01.mp4",
@@ -56,7 +56,7 @@
       "reaction": "",
       "still": false,
       "layout": "split",
-      "kineticTitle": "INFRASTRUCTURES TOUCHÉES"
+      "kineticTitle": ""
     },
     {
       "src": "media/scene_02.mp4",
@@ -110,7 +110,7 @@
       "reaction": "",
       "still": false,
       "layout": "split",
-      "kineticTitle": "SITUATION CRITIQUE"
+      "kineticTitle": ""
     },
     {
       "src": "media/scene_04.mp4",
@@ -164,7 +164,7 @@
       "reaction": "",
       "still": false,
       "layout": "full",
-      "kineticTitle": "DON GHAITH CUT"
+      "kineticTitle": ""
     },
     {
       "src": null,

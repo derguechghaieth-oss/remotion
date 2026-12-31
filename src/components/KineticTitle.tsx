@@ -19,8 +19,9 @@ export const KineticTitle: React.FC<{
     <AbsoluteFill
       style={{
         display: "flex",
-        justifyContent: "center",
+        justifyContent: "flex-start",
         alignItems: "center",
+        paddingTop: "15%",
         pointerEvents: "none",
         zIndex: 100,
       }}
@@ -28,15 +29,17 @@ export const KineticTitle: React.FC<{
       <div
         style={{
           fontFamily: '"DGC Sans", sans-serif',
-          fontSize: Math.round(width * 0.08),
+          fontSize: Math.round(width * 0.05),
           fontWeight: 900,
           color: color,
           textTransform: "uppercase",
           textAlign: "center",
           opacity,
           transform: `scale(${scale})`,
-          textShadow: "0 10px 20px rgba(0,0,0,0.5)",
-          padding: "20px",
+          textShadow: "0 4px 10px rgba(0,0,0,0.5)",
+          padding: "10px 20px",
+          background: "rgba(0,0,0,0.4)",
+          borderRadius: 10,
         }}
       >
         {text}
